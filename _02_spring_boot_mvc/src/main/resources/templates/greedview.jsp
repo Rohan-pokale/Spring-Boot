@@ -1,0 +1,15 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greed View</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<h1> Hello, Greed View! </h1>
+<p> This is a simple JSP page to demonstrate the Greed View. </p>
+<p> You can add more content here as needed. </p>
+<p> Enjoy your day! </p>
+</body>>
+</html>
